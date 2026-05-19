@@ -19,21 +19,21 @@ const contactCardList = [
         title: "GitHub",
         link: "https://github.jasonxu.me"
     },
-    {
-        image: "./images/contact/Document.svg",
-        title: "Resume",
-        link: "https://resume.jasonxu.me/"
-    },
+    // {
+    //     image: "./images/contact/Document.svg",
+    //     title: "Resume",
+    //     link: "https://resume.jasonxu.me/"
+    // },
     {
         image: "./images/contact/17.svg",
         title: "My Story",
         link: "https://17.jasonxu.me"
     },
-    // {
-    //     image: "./images/contact/HighSchool.svg",
-    //     title: "HS Portfolio",
-    //     link: "https://hs.jasonxu.me/"
-    // },
+    {
+        image: "./images/contact/HighSchool.svg",
+        title: "HS Portfolio",
+        link: "https://hs.jasonxu.me/"
+    },
     // ...existing code...
 ];
 
