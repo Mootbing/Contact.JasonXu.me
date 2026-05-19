@@ -136,14 +136,14 @@ export default function ContactJason({ ...props }) {
             }}>
               JASON XU
             </h1>
-            <p className={styles.nameSubtitle} style={{
+            {/* <p className={styles.nameSubtitle} style={{
               fontSize: Math.min(constants.SUBTITLE_FONT_SIZE, constants.SUBTITLE_FONT_SIZE * width / 500),
               display: 'block',
               '--final-opacity': width < 800 ? 0.15 : 1,
               animation: `${styles.fadeInToOpacity} 1s ease-in-out forwards 1s`,
             }}>
               <span className={styles.highlight}>ENTREPRENEUR, INNOVATOR, CREATIVE</span>
-            </p>
+            </p> */}
         </div>
       </div>
       <CircularCarousel width={width} height={height} contactCardList={contactCardList} style={{ zIndex: 1000 }} />
